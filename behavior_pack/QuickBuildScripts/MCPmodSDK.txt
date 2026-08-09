@@ -1,0 +1,74 @@
+search_docs
+搜索 ModSDK API 参考文档的详细说明、备注、代码示例和枚举值。 ⚠️ 查找具体 API/事件请优先用 search_api（更精准、更省上下文）。 本工具适合搜索：API 的详细用法说明、参数备注、代码示例、枚举值定义。 支持：模糊匹配、驼峰分词、中文搜索。
+search_api
+精确搜索 ModSDK 的 API 接口或事件（利用结构化数据索引）。 ⚠️ 推荐优先使用 api-index://full Resource 直接浏览API索引，LLM语义理解比关键词搜索更精准。 找到API名后用 get_api_detail 获取完整签名。本工具适合探索性搜索（不确定API名称时）。 搜索示例： - "GetPlayerPos" - 查找获取玩家位置的 API - "玩家死亡" - 查找玩家死亡相关事件 - "按钮" / "button" - 查找 UI 按钮相关 API - "SetBlock" - 查找方块放置相关的 API
+get_api_detail
+按精确名称获取 API/事件的完整详情（参数签名、返回值、描述）。 推荐工作流：先通过 api-index Resource 浏览索引找到API名 → 再用本工具获取完整签名。 也可配合 search_api 使用：search_api 找到大致目标 → get_api_detail 获取精确参数。
+get_document
+获取指定文档内容。大文档（>8000字符）会自动返回目录结构，建议优先使用 get_document_section 获取具体章节。
+get_document_section
+获取文档中指定章节的内容。
+list_documents
+列出所有可用的文档。
+get_document_structure
+获取文档的结构（章节目录）。
+reload_documents
+重新加载所有文档。当文档更新后使用。
+generate_mod_project
+生成一个完整的 Mod 项目模板，包含入口文件、服务端系统、客户端系统。 【重要：脚本目录必须直接放在 behavior_pack 下面】 脚本文件夹直接放在行为包根目录下，这是网易 ModSDK 的强制要求！ 【项目结构规范】 1. 脚本文件夹命名：{mod_id}_Script（如 myMod_Script） 2. 脚本文件夹必须位于：behavior_pack_{mod_id}/{mod_id}_Script/（直接在行为包根目录下） 3. 每个 Python 文件夹包含 __init__.py 4. modMain.py 的 @Mod.Binding(name=...) 与脚本文件夹名同步 【RegisterSystem 路径规范】 路径必须从脚本根目录开始： - 服务端: "{mod_id}_Script.scripts.{mod_id}.server.XxxServerSystem" - 客户端: "{mod_id}_Script.scripts.{mod_id}.client.XxxClientSystem" 代码遵循 ModSDK 编码规范（详见系统指令或 get_best_practices 工具）
+generate_server_system
+生成服务端系统代码。
+generate_client_system
+生成客户端系统代码。
+generate_event_listener
+生成事件监听器代码。
+generate_custom_command
+生成自定义命令代码。
+generate_custom_item
+生成自定义物品代码和 JSON 配置。
+generate_custom_block
+生成自定义方块代码和 JSON 配置。
+generate_item_json
+生成自定义物品的 JSON 文件（行为包 + 资源包）。 【适用于 NetEase 我的世界数据驱动物品】 【重要】format_version 必须使用 "1.10"，这是网易版的强制要求！ 生成内容： - 行为包物品 JSON: behavior_pack_<namespace>/netease_items_beh/<namespace>_<item_id>.json - 资源包物品 JSON: resource_pack_<namespace>/netease_items_res/<namespace>_<item_id>.json 物品组件支持（1.10 版本格式）： - minecraft:max_stack_size - 最大堆叠数（直接数值） - minecraft:hand_equipped - 是否手持装备（布尔值） - minecraft:food - 食物组件 - minecraft:max_damage - 耐久度 - netease:customtips - 网易自定义提示 等更多 NetEase 特有组件 【注意】资源包的 minecraft:icon 使用字符串格式，不是对象格式
+generate_block_json
+生成自定义方块的 JSON 文件。 【适用于 NetEase 我的世界数据驱动方块】 【重要】format_version 必须使用 "1.10.0"，这是网易版的强制要求！ 生成内容： - 行为包方块 JSON: behavior_pack_<namespace>/netease_blocks/<namespace>_<block_id>.json 方块组件支持（1.10.0 版本格式，使用旧版组件名）： - minecraft:destroy_time - 挖掘时间 {"value": 2.0} - minecraft:explosion_resistance - 爆炸抗性 {"value": 10.0} - minecraft:block_light_emission - 发光等级 {"emission": 15} - minecraft:block_light_absorption - 遮光等级 {"value": 15} - minecraft:friction - 摩擦力 - netease:solid - 是否为固体方块 - netease:tier - 挖掘等级和工具类型 等更多网易特有组件 【注意】不要使用 1.19.20+ 的新版组件名（如 destructible_by_mining）
+generate_recipe_json
+生成合成配方 JSON 文件。 【配方类型】 - shaped: 有序合成（工作台） - shapeless: 无序合成（工作台） - furnace: 熔炉配方 【文件位置】 behavior_pack_<namespace>/netease_recipes/<recipe_id>.json
+generate_entity_json
+生成自定义实体 JSON 文件（行为包 + 资源包）。 【适用于自定义生物/实体】 遵循 NetEase ModSDK 3.8 官方文档规范 生成内容： - 行为包实体 JSON: behavior_pack_<namespace>/entities/<namespace>_<entity_id>.json - 资源包实体 JSON: resource_pack_<namespace>/entity/<namespace>_<entity_id>.entity.json 实体组件支持： - minecraft:health - 生命值 - minecraft:movement - 移动速度 - minecraft:collision_box - 碰撞箱 - minecraft:type_family - 实体家族 - minecraft:physics - 物理 - minecraft:navigation.walk - 寻路 - runtime_identifier - 基于哪个原版实体构建 等更多组件
+generate_loot_table_json
+生成战利品表 JSON 文件。 【适用于】 - 实体死亡掉落 - 方块破坏掉落 - 宝箱战利品 【文件位置】 behavior_pack_<namespace>/loot_tables/<path>.json 【池（Pool）结构】 每个池包含多个条目，每次从池中随机抽取
+generate_spawn_rules_json
+生成实体生成规则 JSON 文件。 【适用于自然生成的生物】 【文件位置】 behavior_pack_<namespace>/spawn_rules/<namespace>_<entity_id>.json 【控制项】 - population_control: 种群控制类型 (animal/monster/water_animal/ambient) - spawn_weight: 生成权重 - herd_size: 群组大小
+generate_sword_json
+【一键生成】自定义剑类武器 JSON 包含：耐久度、武器伤害、附魔、可修复等完整组件配置。
+generate_pickaxe_json
+【一键生成】自定义镐类工具 JSON 包含：耐久度、挖掘速度（石头/金属类方块）、附魔、可修复。
+generate_axe_json
+【一键生成】自定义斧类工具 JSON 包含：攻击伤害、耐久度、木头类方块挖掘加速、附魔、可修复。
+generate_shovel_json
+【一键生成】自定义锹类工具 JSON 包含：耐久度、泥土/沙子/沙砾类方块挖掘加速、附魔、可修复。
+generate_hoe_json
+【一键生成】自定义锄类工具 JSON 包含：耐久度、附魔、可修复。用于耕地。
+generate_food_json
+【一键生成】自定义食物物品 JSON 包含：饥饿值、饱和度、可随时食用、药水效果等。
+generate_armor_json
+【一键生成】自定义盔甲物品 JSON 包含：护甲值、穿戴槽位、耐久度、附魔、可修复。 槽位选项：slot.armor.head / slot.armor.chest / slot.armor.legs / slot.armor.feet
+generate_bow_json
+【一键生成】自定义弓类武器 JSON 包含：耐久度、蓄力时间、弓箭发射、附魔。
+generate_throwable_json
+【一键生成】自定义可投掷物品 JSON（如雪球、末影珍珠） 包含：投掷组件、弹射物实体、发射力度。
+review_code
+审查 NetEase ModSDK 代码，检测性能问题、架构违规和 Python 2.7 兼容性问题。 【重要】ModSDK 运行在 Python 2.7 环境！ 【审查检查项】 🔴 严重问题（CRITICAL）- 必须修复： 1. Python 2.7 不兼容语法（f-string、type hints、print()函数、async/await） 2. 客户端/服务端混用（ServerSystem 导入 clientApi） 3. GetEngineCompFactory 未缓存（在函数内调用） 4. 函数内 import（每次调用都执行 import） 5. Tick 事件无降帧（每帧执行耗时操作） 🟠 警告问题（WARNING）- 建议修复： 6. BroadcastToAllClient 滥用 7. ServerBlockEntityTickEvent 无加盐 8. 组件重复创建（循环内创建组件） 9. 大量字符串拼接 🟡 优化建议（SUGGESTION）- 可选： 10. 魔法数字 11. 缺少错误处理 12. 事件命名不规范 【输出格式】 对每个问题输出：严重程度 + 位置 + 问题代码 + 修复建议 【审查报告】 最后提供统计和整体评价
+search_components
+搜索基岩版组件（物品/方块/实体/网易特有）。 【支持的组件类型】 - item: 物品组件（minecraft:food, minecraft:durability 等） - block: 方块组件（minecraft:friction, minecraft:geometry 等） - entity: 实体组件（minecraft:health, minecraft:movement 等） - netease: 网易特有组件（netease:customtips, netease:tier 等） - all: 搜索所有类型（默认） 【使用场景】 - 查询组件用法和属性 - 确认组件是否存在 - 获取组件配置示例
+get_component_details
+获取指定组件的详细信息。 需要提供完整的组件 ID，如： - minecraft:food - minecraft:durability - netease:customtips - minecraft:behavior.melee_attack
+list_components
+列出所有可用的组件。 【组件分类】 - item: 物品组件（22个） - block: 方块组件（22个） - entity: 实体组件（19个） - netease_item: 网易物品组件（4个） - netease_block: 网易方块组件（7个）
+get_best_practices
+获取 ModSDK 最佳实践规则。 【规则分类】 - python27_compatibility: Python 2.7 兼容性规则 - client_server_separation: 客户端/服务端分离规则 - performance: 性能优化规则 - modsdk_38_migration: ModSDK 3.8 迁移规则 - all: 所有规则（默认）
+get_architecture_pattern
+获取 ModSDK 核心架构模式的完整代码示例。 当你不确定如何组合多个API实现一个完整功能时，先查架构模式。 可用模式：跨端通信、组件使用、UI开发流程、实体创建与管理、定时任务、物品掉落与生成 不传参数返回所有可用模式列表。
+browse_api_category
+按分类浏览API/事件列表。当 search_api 搜索不到时

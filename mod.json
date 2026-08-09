@@ -1,0 +1,7 @@
+{
+  "net_version": "1.0.0",
+  "name": "QuickBuild",
+  "version": "1.0.0",
+  "description": "快速建造模组 - 支持两点清除和两点填充",
+  "author": "QuickBuild Team"
+}

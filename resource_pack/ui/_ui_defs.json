@@ -1,0 +1,3 @@
+{
+    "ui_defs": ["ui/quick_build_ui.json", "ui/quick_build_chain_ui.json"]
+}

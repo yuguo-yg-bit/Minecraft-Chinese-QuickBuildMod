@@ -1,0 +1,170 @@
+{
+  "namespace": "quickbuild",
+  "quick_build_main": {
+    "type": "screen",
+    "size": [80, 300],
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "offset": [-10, 10],
+    "controls": [
+      {
+        "title_label": {
+          "type": "label",
+          "text": "快速建造",
+          "size": [80, 20],
+          "font_type": "default",
+          "color": [1.0, 0.843, 0.0],
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "text_alignment": "center"
+        }
+      },
+      {
+        "btn_clear": {
+          "type": "button",
+          "size": [80, 30],
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [0, 24],
+          "default_control": "btn_clear_default",
+          "hover_control": "btn_clear_hover",
+          "pressed_control": "btn_clear_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_clear_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [80, 30] } },
+            { "btn_clear_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [80, 30] } },
+            { "btn_clear_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [80, 30] } },
+            { "btn_clear_label": { "type": "label", "text": "两点清除[K]", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "btn_fill": {
+          "type": "button",
+          "size": [80, 30],
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [0, 58],
+          "default_control": "btn_fill_default",
+          "hover_control": "btn_fill_hover",
+          "pressed_control": "btn_fill_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_fill_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [80, 30] } },
+            { "btn_fill_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [80, 30] } },
+            { "btn_fill_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [80, 30] } },
+            { "btn_fill_label": { "type": "label", "text": "两点填充[F]", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "btn_extend": {
+          "type": "button",
+          "size": [80, 30],
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [0, 92],
+          "default_control": "btn_extend_default",
+          "hover_control": "btn_extend_hover",
+          "pressed_control": "btn_extend_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_extend_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [80, 30] } },
+            { "btn_extend_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [80, 30] } },
+            { "btn_extend_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [80, 30] } },
+            { "btn_extend_label": { "type": "label", "text": "单点延长[J]", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "btn_copy": {
+          "type": "button",
+          "size": [80, 30],
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [0, 126],
+          "default_control": "btn_copy_default",
+          "hover_control": "btn_copy_hover",
+          "pressed_control": "btn_copy_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_copy_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [80, 30] } },
+            { "btn_copy_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [80, 30] } },
+            { "btn_copy_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [80, 30] } },
+            { "btn_copy_label": { "type": "label", "text": "复制[C]", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "btn_paste": {
+          "type": "button",
+          "size": [80, 30],
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [0, 160],
+          "default_control": "btn_paste_default",
+          "hover_control": "btn_paste_hover",
+          "pressed_control": "btn_paste_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_paste_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [80, 30] } },
+            { "btn_paste_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [80, 30] } },
+            { "btn_paste_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [80, 30] } },
+            { "btn_paste_label": { "type": "label", "text": "粘贴[V]", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "btn_cancel": {
+          "type": "button",
+          "size": [80, 30],
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [0, 194],
+          "default_control": "btn_cancel_default",
+          "hover_control": "btn_cancel_hover",
+          "pressed_control": "btn_cancel_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_cancel_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [80, 30] } },
+            { "btn_cancel_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [80, 30] } },
+            { "btn_cancel_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [80, 30] } },
+            { "btn_cancel_label": { "type": "label", "text": "取消操作[退格]", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "btn_undo": {
+          "type": "button",
+          "size": [80, 30],
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [0, 228],
+          "default_control": "btn_undo_default",
+          "hover_control": "btn_undo_hover",
+          "pressed_control": "btn_undo_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_undo_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [80, 30] } },
+            { "btn_undo_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [80, 30] } },
+            { "btn_undo_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [80, 30] } },
+            { "btn_undo_label": { "type": "label", "text": "撤销[U]", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "status_label": {
+          "type": "label",
+          "size": [80, 36],
+          "font_type": "default",
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [0, 262],
+          "text": " ",
+          "text_alignment": "center",
+          "color": [0.667, 0.667, 0.667]
+        }
+      }
+    ]
+  }
+}

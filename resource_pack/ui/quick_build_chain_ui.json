@@ -1,0 +1,294 @@
+{
+  "namespace": "quickbuild",
+  "quick_build_chain": {
+    "type": "screen",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "controls": [
+      {
+        "bg": {
+          "type": "image",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [200, 290],
+          "offset": [-100, -145],
+          "texture": "textures/netease/common/button/default",
+          "alpha": 0.85
+        }
+      },
+      {
+        "title": {
+          "type": "label",
+          "text": "连锁开采设置",
+          "size": [140, 20],
+          "offset": [-90, -140],
+          "color": [1.0, 0.843, 0.0],
+          "font_type": "default",
+          "text_alignment": "left"
+        }
+      },
+      {
+        "btn_close": {
+          "type": "button",
+          "size": [20, 20],
+          "offset": [75, -140],
+          "default_control": "btn_close_default",
+          "hover_control": "btn_close_hover",
+          "pressed_control": "btn_close_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_close_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [20, 20] } },
+            { "btn_close_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [20, 20] } },
+            { "btn_close_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [20, 20] } },
+            { "btn_close_label": { "type": "label", "text": "X", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 0.3, 0.3], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "focus_indicator": { "type": "label", "text": "[W]", "size": [25, 15], "offset": [-90, -117], "color": [1.0, 0.843, 0.0], "font_type": "default", "text_alignment": "center" }
+      },
+      {
+        "w_label": { "type": "label", "text": "宽", "size": [15, 15], "offset": [-62, -113], "color": [1.0, 1.0, 1.0], "font_type": "default" }
+      },
+      {
+        "btn_w_minus": {
+          "type": "button",
+          "size": [20, 20],
+          "offset": [-44, -115],
+          "default_control": "btn_w_minus_default",
+          "hover_control": "btn_w_minus_hover",
+          "pressed_control": "btn_w_minus_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_w_minus_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [20, 20] } },
+            { "btn_w_minus_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [20, 20] } },
+            { "btn_w_minus_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [20, 20] } },
+            { "btn_w_minus_label": { "type": "label", "text": "-", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "w_value": { "type": "label", "text": "3", "size": [22, 20], "offset": [-22, -115], "color": [1.0, 1.0, 1.0], "font_type": "default", "text_alignment": "center" }
+      },
+      {
+        "btn_w_plus": {
+          "type": "button",
+          "size": [20, 20],
+          "offset": [0, -115],
+          "default_control": "btn_w_plus_default",
+          "hover_control": "btn_w_plus_hover",
+          "pressed_control": "btn_w_plus_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_w_plus_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [20, 20] } },
+            { "btn_w_plus_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [20, 20] } },
+            { "btn_w_plus_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [20, 20] } },
+            { "btn_w_plus_label": { "type": "label", "text": "+", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "h_label": { "type": "label", "text": "高", "size": [15, 15], "offset": [28, -113], "color": [1.0, 1.0, 1.0], "font_type": "default" }
+      },
+      {
+        "btn_h_minus": {
+          "type": "button",
+          "size": [20, 20],
+          "offset": [46, -115],
+          "default_control": "btn_h_minus_default",
+          "hover_control": "btn_h_minus_hover",
+          "pressed_control": "btn_h_minus_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_h_minus_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [20, 20] } },
+            { "btn_h_minus_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [20, 20] } },
+            { "btn_h_minus_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [20, 20] } },
+            { "btn_h_minus_label": { "type": "label", "text": "-", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "h_value": { "type": "label", "text": "3", "size": [22, 20], "offset": [68, -115], "color": [1.0, 1.0, 1.0], "font_type": "default", "text_alignment": "center" }
+      },
+      {
+        "btn_h_plus": {
+          "type": "button",
+          "size": [20, 20],
+          "offset": [75, -115],
+          "default_control": "btn_h_plus_default",
+          "hover_control": "btn_h_plus_hover",
+          "pressed_control": "btn_h_plus_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_h_plus_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [20, 20] } },
+            { "btn_h_plus_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [20, 20] } },
+            { "btn_h_plus_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [20, 20] } },
+            { "btn_h_plus_label": { "type": "label", "text": "+", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "d_label": { "type": "label", "text": "深", "size": [15, 15], "offset": [-90, -88], "color": [1.0, 1.0, 1.0], "font_type": "default" }
+      },
+      {
+        "btn_d_minus": {
+          "type": "button",
+          "size": [20, 20],
+          "offset": [-72, -90],
+          "default_control": "btn_d_minus_default",
+          "hover_control": "btn_d_minus_hover",
+          "pressed_control": "btn_d_minus_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_d_minus_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [20, 20] } },
+            { "btn_d_minus_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [20, 20] } },
+            { "btn_d_minus_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [20, 20] } },
+            { "btn_d_minus_label": { "type": "label", "text": "-", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "d_value": { "type": "label", "text": "2", "size": [22, 20], "offset": [-50, -90], "color": [1.0, 1.0, 1.0], "font_type": "default", "text_alignment": "center" }
+      },
+      {
+        "btn_d_plus": {
+          "type": "button",
+          "size": [20, 20],
+          "offset": [-28, -90],
+          "default_control": "btn_d_plus_default",
+          "hover_control": "btn_d_plus_hover",
+          "pressed_control": "btn_d_plus_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_d_plus_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [20, 20] } },
+            { "btn_d_plus_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [20, 20] } },
+            { "btn_d_plus_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [20, 20] } },
+            { "btn_d_plus_label": { "type": "label", "text": "+", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "anchor_title": { "type": "label", "text": "锚点(方向键移动)", "size": [180, 15], "offset": [-90, -65], "color": [0.7, 0.7, 0.7], "font_type": "default", "text_alignment": "center" }
+      },
+      {"anc_r0_c0": {"type":"button","size":[15,15],"offset":[-90,-48],"default_control":"anc_r0_c0_d","hover_control":"anc_r0_c0_h","pressed_control":"anc_r0_c0_p","is_handle_button_move_event":true,"controls":[{"anc_r0_c0_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r0_c0_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r0_c0_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r0_c1": {"type":"button","size":[15,15],"offset":[-73,-48],"default_control":"anc_r0_c1_d","hover_control":"anc_r0_c1_h","pressed_control":"anc_r0_c1_p","is_handle_button_move_event":true,"controls":[{"anc_r0_c1_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r0_c1_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r0_c1_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r0_c2": {"type":"button","size":[15,15],"offset":[-56,-48],"default_control":"anc_r0_c2_d","hover_control":"anc_r0_c2_h","pressed_control":"anc_r0_c2_p","is_handle_button_move_event":true,"controls":[{"anc_r0_c2_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r0_c2_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r0_c2_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r0_c3": {"type":"button","size":[15,15],"offset":[-39,-48],"default_control":"anc_r0_c3_d","hover_control":"anc_r0_c3_h","pressed_control":"anc_r0_c3_p","is_handle_button_move_event":true,"controls":[{"anc_r0_c3_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r0_c3_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r0_c3_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r0_c4": {"type":"button","size":[15,15],"offset":[-22,-48],"default_control":"anc_r0_c4_d","hover_control":"anc_r0_c4_h","pressed_control":"anc_r0_c4_p","is_handle_button_move_event":true,"controls":[{"anc_r0_c4_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r0_c4_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r0_c4_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r1_c0": {"type":"button","size":[15,15],"offset":[-90,-31],"default_control":"anc_r1_c0_d","hover_control":"anc_r1_c0_h","pressed_control":"anc_r1_c0_p","is_handle_button_move_event":true,"controls":[{"anc_r1_c0_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r1_c0_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r1_c0_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r1_c1": {"type":"button","size":[15,15],"offset":[-73,-31],"default_control":"anc_r1_c1_d","hover_control":"anc_r1_c1_h","pressed_control":"anc_r1_c1_p","is_handle_button_move_event":true,"controls":[{"anc_r1_c1_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r1_c1_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r1_c1_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r1_c2": {"type":"button","size":[15,15],"offset":[-56,-31],"default_control":"anc_r1_c2_d","hover_control":"anc_r1_c2_h","pressed_control":"anc_r1_c2_p","is_handle_button_move_event":true,"controls":[{"anc_r1_c2_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r1_c2_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r1_c2_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r1_c3": {"type":"button","size":[15,15],"offset":[-39,-31],"default_control":"anc_r1_c3_d","hover_control":"anc_r1_c3_h","pressed_control":"anc_r1_c3_p","is_handle_button_move_event":true,"controls":[{"anc_r1_c3_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r1_c3_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r1_c3_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r1_c4": {"type":"button","size":[15,15],"offset":[-22,-31],"default_control":"anc_r1_c4_d","hover_control":"anc_r1_c4_h","pressed_control":"anc_r1_c4_p","is_handle_button_move_event":true,"controls":[{"anc_r1_c4_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r1_c4_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r1_c4_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r2_c0": {"type":"button","size":[15,15],"offset":[-90,-14],"default_control":"anc_r2_c0_d","hover_control":"anc_r2_c0_h","pressed_control":"anc_r2_c0_p","is_handle_button_move_event":true,"controls":[{"anc_r2_c0_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r2_c0_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r2_c0_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r2_c1": {"type":"button","size":[15,15],"offset":[-73,-14],"default_control":"anc_r2_c1_d","hover_control":"anc_r2_c1_h","pressed_control":"anc_r2_c1_p","is_handle_button_move_event":true,"controls":[{"anc_r2_c1_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r2_c1_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r2_c1_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r2_c2": {"type":"button","size":[15,15],"offset":[-56,-14],"default_control":"anc_r2_c2_d","hover_control":"anc_r2_c2_h","pressed_control":"anc_r2_c2_p","is_handle_button_move_event":true,"controls":[{"anc_r2_c2_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r2_c2_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r2_c2_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r2_c3": {"type":"button","size":[15,15],"offset":[-39,-14],"default_control":"anc_r2_c3_d","hover_control":"anc_r2_c3_h","pressed_control":"anc_r2_c3_p","is_handle_button_move_event":true,"controls":[{"anc_r2_c3_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r2_c3_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r2_c3_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r2_c4": {"type":"button","size":[15,15],"offset":[-22,-14],"default_control":"anc_r2_c4_d","hover_control":"anc_r2_c4_h","pressed_control":"anc_r2_c4_p","is_handle_button_move_event":true,"controls":[{"anc_r2_c4_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r2_c4_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r2_c4_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r3_c0": {"type":"button","size":[15,15],"offset":[-90,3],"default_control":"anc_r3_c0_d","hover_control":"anc_r3_c0_h","pressed_control":"anc_r3_c0_p","is_handle_button_move_event":true,"controls":[{"anc_r3_c0_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r3_c0_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r3_c0_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r3_c1": {"type":"button","size":[15,15],"offset":[-73,3],"default_control":"anc_r3_c1_d","hover_control":"anc_r3_c1_h","pressed_control":"anc_r3_c1_p","is_handle_button_move_event":true,"controls":[{"anc_r3_c1_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r3_c1_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r3_c1_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r3_c2": {"type":"button","size":[15,15],"offset":[-56,3],"default_control":"anc_r3_c2_d","hover_control":"anc_r3_c2_h","pressed_control":"anc_r3_c2_p","is_handle_button_move_event":true,"controls":[{"anc_r3_c2_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r3_c2_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r3_c2_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r3_c3": {"type":"button","size":[15,15],"offset":[-39,3],"default_control":"anc_r3_c3_d","hover_control":"anc_r3_c3_h","pressed_control":"anc_r3_c3_p","is_handle_button_move_event":true,"controls":[{"anc_r3_c3_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r3_c3_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r3_c3_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r3_c4": {"type":"button","size":[15,15],"offset":[-22,3],"default_control":"anc_r3_c4_d","hover_control":"anc_r3_c4_h","pressed_control":"anc_r3_c4_p","is_handle_button_move_event":true,"controls":[{"anc_r3_c4_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r3_c4_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r3_c4_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r4_c0": {"type":"button","size":[15,15],"offset":[-90,20],"default_control":"anc_r4_c0_d","hover_control":"anc_r4_c0_h","pressed_control":"anc_r4_c0_p","is_handle_button_move_event":true,"controls":[{"anc_r4_c0_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r4_c0_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r4_c0_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r4_c1": {"type":"button","size":[15,15],"offset":[-73,20],"default_control":"anc_r4_c1_d","hover_control":"anc_r4_c1_h","pressed_control":"anc_r4_c1_p","is_handle_button_move_event":true,"controls":[{"anc_r4_c1_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r4_c1_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r4_c1_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r4_c2": {"type":"button","size":[15,15],"offset":[-56,20],"default_control":"anc_r4_c2_d","hover_control":"anc_r4_c2_h","pressed_control":"anc_r4_c2_p","is_handle_button_move_event":true,"controls":[{"anc_r4_c2_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r4_c2_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r4_c2_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r4_c3": {"type":"button","size":[15,15],"offset":[-39,20],"default_control":"anc_r4_c3_d","hover_control":"anc_r4_c3_h","pressed_control":"anc_r4_c3_p","is_handle_button_move_event":true,"controls":[{"anc_r4_c3_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r4_c3_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r4_c3_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {"anc_r4_c4": {"type":"button","size":[15,15],"offset":[-22,20],"default_control":"anc_r4_c4_d","hover_control":"anc_r4_c4_h","pressed_control":"anc_r4_c4_p","is_handle_button_move_event":true,"controls":[{"anc_r4_c4_d":{"type":"image","texture":"textures/netease/common/button/default","size":[15,15]}},{"anc_r4_c4_h":{"type":"image","texture":"textures/netease/common/button/hover","size":[15,15]}},{"anc_r4_c4_p":{"type":"image","texture":"textures/netease/common/button/pressed","size":[15,15]}}]}},
+      {
+        "lock_x_title": { "type": "label", "text": "锁X轴", "size": [35, 15], "offset": [-90, 43], "color": [1.0, 1.0, 1.0], "font_type": "default" }
+      },
+      {
+        "btn_lock_x": {
+          "type": "button",
+          "size": [35, 20],
+          "offset": [-52, 41],
+          "default_control": "btn_lock_x_default",
+          "hover_control": "btn_lock_x_hover",
+          "pressed_control": "btn_lock_x_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_lock_x_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [35, 20] } },
+            { "btn_lock_x_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [35, 20] } },
+            { "btn_lock_x_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [35, 20] } },
+            { "btn_lock_x_label": { "type": "label", "text": "关", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "lock_y_title": { "type": "label", "text": "锁Y轴", "size": [35, 15], "offset": [0, 43], "color": [1.0, 1.0, 1.0], "font_type": "default" }
+      },
+      {
+        "btn_lock_y": {
+          "type": "button",
+          "size": [35, 20],
+          "offset": [38, 41],
+          "default_control": "btn_lock_y_default",
+          "hover_control": "btn_lock_y_hover",
+          "pressed_control": "btn_lock_y_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_lock_y_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [35, 20] } },
+            { "btn_lock_y_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [35, 20] } },
+            { "btn_lock_y_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [35, 20] } },
+            { "btn_lock_y_label": { "type": "label", "text": "关", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 1.0, 1.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "btn_start": {
+          "type": "button",
+          "size": [55, 25],
+          "offset": [-90, 67],
+          "default_control": "btn_start_default",
+          "hover_control": "btn_start_hover",
+          "pressed_control": "btn_start_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_start_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [55, 25] } },
+            { "btn_start_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [55, 25] } },
+            { "btn_start_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [55, 25] } },
+            { "btn_start_label": { "type": "label", "text": "开启(回车)", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [0.0, 1.0, 0.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "btn_pause": {
+          "type": "button",
+          "size": [55, 25],
+          "offset": [-28, 67],
+          "default_control": "btn_pause_default",
+          "hover_control": "btn_pause_hover",
+          "pressed_control": "btn_pause_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_pause_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [55, 25] } },
+            { "btn_pause_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [55, 25] } },
+            { "btn_pause_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [55, 25] } },
+            { "btn_pause_label": { "type": "label", "text": "暂停(空格)", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 0.843, 0.0], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "btn_cancel": {
+          "type": "button",
+          "size": [55, 25],
+          "offset": [34, 67],
+          "default_control": "btn_cancel_default",
+          "hover_control": "btn_cancel_hover",
+          "pressed_control": "btn_cancel_pressed",
+          "is_handle_button_move_event": true,
+          "controls": [
+            { "btn_cancel_default": { "type": "image", "texture": "textures/netease/common/button/default", "size": [55, 25] } },
+            { "btn_cancel_hover": { "type": "image", "texture": "textures/netease/common/button/hover", "size": [55, 25] } },
+            { "btn_cancel_pressed": { "type": "image", "texture": "textures/netease/common/button/pressed", "size": [55, 25] } },
+            { "btn_cancel_label": { "type": "label", "text": "取消(退格)", "font_type": "default", "anchor_from": "center", "anchor_to": "center", "text_alignment": "center", "color": [1.0, 0.3, 0.3], "layer": 3 } }
+          ]
+        }
+      },
+      {
+        "chain_status": { "type": "label", "text": "Tab切换WHD | 1-5设值 | +/-增减 | 方向键移锚点 | 退格关闭", "size": [180, 20], "offset": [-90, 95], "color": [0.5, 0.5, 0.5], "font_type": "default", "text_alignment": "center" }
+      }
+    ]
+  }
+}

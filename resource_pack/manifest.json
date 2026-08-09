@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "QuickBuild Resource Pack",
+    "description": "快速建造资源包",
+    "uuid": "7e8f9a0b-1c2d-4e3f-0a4b-5c6d7e8f9a0b",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 18, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "8f9a0b1c-2d3e-4f4a-1b5c-6d7e8f9a0b1c",
+      "version": [1, 0, 0]
+    }
+  ]
+}
