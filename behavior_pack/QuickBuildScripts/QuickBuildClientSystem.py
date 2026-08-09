@@ -520,8 +520,8 @@ class QuickBuildChainScreen(clientApi.GetScreenNodeCls()):
         clientSystem = clientApi.GetSystem("QuickBuild", "QuickBuildClientSystem")
         if clientSystem:
             clientSystem.chainScreen = None
-        self.SetVisible(False)
-        clientApi.PopScreen("QuickBuild", "QuickBuildChainUI")
+        self.SetVisible(visible=False)
+        clientApi.PopScreen("QuickBuildChainUI")
 
     def OnWMinus(self, args):
         if self.chainWidth > 1:

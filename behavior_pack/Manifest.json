@@ -3,14 +3,14 @@
   "header": {
     "name": "QuickBuild Behavior Pack",
     "description": "快速建造行为包",
-    "uuid": "5c6d7e8f-9a0b-4c1d-8e2f-3a4b5c6d7e8f",
+    "uuid": "4d97d145-6368-4244-83a9-db0508dc4b8a",
     "version": [1, 0, 0],
     "min_engine_version": [1, 18, 0]
   },
   "modules": [
     {
       "type": "data",
-      "uuid": "6d7e8f9a-0b1c-4d2e-9f3a-4b5c6d7e8f9a",
+      "uuid": "38676353-f926-4fa1-8993-dc8bfceb8d54",
       "version": [1, 0, 0]
     }
   ]
